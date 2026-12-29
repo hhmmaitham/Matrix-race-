@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ماتريكس فاير | Matrix Fire — هيثم ماتركس</title>
+  <style>
+    :root {
+      --bg: #060b09;
+      --panel: #0c1713;
+      --card: #102019;
+      --border: #1e3d31;
+      --green: #00ff88;
+      --emerald: #10b981;
+      --gold: #f59e0b;
+      --text: #eefcf5;
+      --muted: #9bc4b4;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(0, 255, 136, 0.14), transparent 55%),
+        radial-gradient(circle at 15% 85%, rgba(16, 185, 129, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .portal {
+      width: 100%;
+      max-width: 760px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-ring {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: 2px solid var(--green);
+      background: #07120d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 0 24px rgba(0, 255, 136, 0.25);
+    }
+
+    .logo-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .logo-fallback {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: 1px;
+    }
+
+    .title-group h1 {
+      font-size: 1.65rem;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+
+    .title-group p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin: 22px 0;
+    }
+
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .info-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-bottom: 4px;
+    }
+
+    .info-card strong {
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: #04120b;
+      box-shadow: 0 8px 24px rgba(0, 255, 136, 0.25);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #191002;
+    }
+
+    .btn-ghost {
+      background: var(--card);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .status-msg {
+      margin-top: 12px;
+      min-height: 22px;
+      color: var(--emerald);
+      font-size: 0.9rem;
+    }
+
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="portal">
+    <header class="header">
+      <div class="logo-ring" aria-label="شعار ماتريكس فاير">
+        <img
+          src="2604.png"
+          alt="شعار Matrix Fire"
+          onload="this.nextElementSibling.style.display='none'"
+          onerror="this.style.display='none'"
+        />
+        <span class="logo-fallback">MF</span>
+      </div>
+      <div class="title-group">
+        <h1>ماتريكس فاير | Matrix Fire</h1>
+        <p>بوابة التحميل الرسمية للعبة بواسطة <strong>هيثم ماتركس (Haitham_matrix)</strong>.</p>
+      </div>
+    </header>
+
+    <section class="info-grid" aria-label="معلومات الإصدار">
+      <div class="info-card">
+        <span>الإصدار</span>
+        <strong>Matrix Fire 2.2 (APK)</strong>
+      </div>
+      <div class="info-card">
+        <span>المطور</span>
+        <strong>هيثم ماتركس</strong>
+      </div>
+      <div class="info-card">
+        <span>الاستضافة</span>
+        <strong>MediaFire المباشر</strong>
+      </div>
+    </section>
+
+    <div class="actions">
+      <a
+        class="btn btn-primary"
+        href="https://www.mediafire.com/file/ttvwtkz0kaw4fq2/Matrix+Fire_2.2.apk/file"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        تحميل اللعبة (MediaFire)
+      </a>
+      <a
+        class="btn btn-gold"
+        href="https://www.youtube.com/@Hm_Matrixx"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        قناة يوتيوب
+      </a>
+      <button type="button" class="btn btn-ghost" id="copyHtmlBtn">
+        نسخ كود HTML
+      </button>
+    </div>
+
+    <div class="status-msg" id="statusMsg" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+      <span>© هيثم ماتركس — جميع الحقوق محفوظة</span>
+      <a href="https://www.youtube.com/@Hm_Matrixx" target="_blank" rel="noopener noreferrer">
+        youtube.com/@Hm_Matrixx
+      </a>
+    </footer>
+  </main>
+
+  <script>
+    const copyBtn = document.getElementById("copyHtmlBtn");
+    const statusMsg = document.getElementById("statusMsg");
+
+    copyBtn.addEventListener("click", async () => {
+      const fullHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      try {
+        await navigator.clipboard.writeText(fullHtml);
+        statusMsg.textContent = "تم نسخ كود HTML بالكامل إلى الحافظة.";
+      } catch (err) {
+        statusMsg.textContent = "تعذر النسخ التلقائي؛ يمكنك حفظ الملف مباشرة.";
+      }
+    });
+  </script>
+</body>
+</html>
