@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لمّة النجوم | هيثم ماتركس</title>
+  <meta name="description" content="صفحة لعبة لمّة النجوم من تطوير هيثم ماتركس (Haitham_matrix). اجمع النجوم بالفانوس، تفادى الصخور والقنابل، وتعرف على أنماط اللعب والأسئلة الشائعة.">
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #06130f;
+      --panel: #0c221b;
+      --card: #102d24;
+      --border: #1e4d3e;
+      --accent: #4dffa0;
+      --accent-2: #a43cff;
+      --gold: #ffd23f;
+      --text: #eefcf5;
+      --muted: #9bc4b4;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      background: radial-gradient(circle at top, #12362a 0%, var(--bg) 62%);
+      color: var(--text);
+      font-family: 'Cairo', Tahoma, sans-serif;
+      line-height: 1.7;
+      padding: 20px 14px 48px;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .ad-slot {
+      background: rgba(12, 34, 27, 0.72);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .hero {
+      background: linear-gradient(160deg, var(--panel), var(--card));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(77, 255, 160, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(77, 255, 160, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Lalezar', Tahoma, sans-serif;
+      font-size: clamp(2.1rem, 5vw, 3rem);
+      font-weight: 400;
+      color: var(--gold);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin-bottom: 18px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border-radius: 14px;
+      padding: 12px 22px;
+      font-weight: 700;
+      font-size: 1rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #052016;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h2, .card h3 {
+      font-family: 'Lalezar', Tahoma, sans-serif;
+      font-weight: 400;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-size: 1.35rem;
+    }
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-right: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .faq-item + .faq-item {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .faq-q {
+      color: var(--text);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 6px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="ad-slot">مساحة إعلانية علوية (Google AdSense — Display Slot 1)</div>
+
+    <section class="hero">
+      <span class="badge">هيثم ماتركس • Haitham_matrix</span>
+      <h1>لمّة النجوم</h1>
+      <p class="lead">
+        لعبة أركيد عربية سريعة: حرّك الفانوس يمين وشمال وفوق وتحت لجمع النجوم والجواهر، وتفادى الصخور والقنابل والنيازك مع تصاعد المستويات وتغيّر العالم بعد 100 نقطة.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#about">تفاصيل اللعبة</a>
+        <a class="btn btn-secondary" href="#faq">الأسئلة الشائعة</a>
+        <a class="btn btn-secondary" href="#privacy">سياسة الخصوصية</a>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>الوضع الكلاسيكي</h3>
+          <p>3 مستويات صعوبة (سهل، صعب، مستحيل) مع حفظ أعلى مستوى وصلت له والوصول للتاج عند 500 نقطة.</p>
+        </div>
+        <div class="card">
+          <h3>لعبة الوقت</h3>
+          <p>تحدّي 60 ثانية لجمع الهدف والانتقال للجولات مع ساعات إضافية ودرع حماية وقلوب.</p>
+        </div>
+        <div class="card">
+          <h3>تحكم مرن</h3>
+          <p>تعمل باللمس والسحب على الموبايل وبالأسهم على الكمبيوتر مع صوت وموسيقى قابلة للكتم.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-slot">مساحة إعلانية وسطى (Google AdSense — Display Slot 2)</div>
+
+    <section id="about" class="card">
+      <h2>عن اللعبة والعوائق</h2>
+      <ul>
+        <li>النجوم والجواهر ترفع رصيدك، ومع كل 10 نجوم يرتفع المستوى وتظهر عوائق أسرع.</li>
+        <li>الدرع (🛡️) يحميك من ضربة واحدة، والقلب (❤️) يزوّد المحاولات حتى 5.</li>
+        <li>عند الوصول إلى 100 نقطة تتغير أجواء العوائق لتحدٍ أعلى.</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="card">
+      <h2>الأسئلة الشائعة</h2>
+      <div class="faq-item">
+        <p class="faq-q">هل اللعبة مجانية؟</p>
+        <p>نعم، اللعبة مجانية بالكامل من تطوير هيثم ماتركس (Haitham_matrix).</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">هل يتم حفظ التقدم؟</p>
+        <p>نعم، يتم حفظ أعلى نتيجة وأعلى مستوى محلياً على متصفحك عبر التخزين المحلي دون الحاجة لحساب.</p>
+      </div>
+    </section>
+
+    <section id="privacy" class="card">
+      <h2>من نحن وسياسة الخصوصية</h2>
+      <p>
+        هذه الصفحة تعريفية بلعبة <strong>لمّة النجوم</strong> ضمن أعمال قناة <strong>Haitham_matrix</strong>. لا نجمع بيانات شخصية حساسة مباشرة، وقد تستخدم الإعلانات المعتمدة من Google AdSense ملفات تعريف ارتباط لعرض إعلانات ملائمة وفق سياسات جوجل.
+      </p>
+    </section>
+
+    <footer>
+      <span>© 2026 هيثم ماتركس</span>
+      <a href="#about">عن اللعبة</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="#privacy">الخصوصية</a>
+    </footer>
+  </div>
+</body>
+</html>
